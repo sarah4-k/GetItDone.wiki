@@ -1,5 +1,5 @@
 For any questions or support, feel free to contact the team members:
-- Waed Alrefai
+- Waeed Alrefaai
 - Sarah Alkherayef
 - Sarah Babgi
 
